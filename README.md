@@ -37,7 +37,7 @@ A simple and interactive **Task Manager Web Application** built using **HTML, CS
 
 ## 🌐 Live Demo
 
-👉 [Click here to view the project](https://yourusername.github.io/smart-task-manager/)
+👉 [Click here to view the project](https://ilanajames.github.io/smart-task-manager/)
 
 ---
 
